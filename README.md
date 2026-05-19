@@ -11,8 +11,8 @@ Müşteri Segmentasyonu için K-Means Kümeleme Analizi
 ## Dosyalar
 - `musteri_segmentasyonu_kmeans.ipynb`: Jupyter/Colab kod dosyası
 - `musteri_segmentasyonu_kmeans.py`: Python kod dosyası
-- `Mall_Customers.csv`: Veri seti dosyası. Bu dosyayı repoya siz eklemelisiniz.
-- `VERİ BİLİMİ Proje.docx`: Final raporu. Bu dosyayı repoya siz ekleyebilirsiniz.
+- `Mall_Customers.csv`: Veri seti dosyası. 
+- `VERİ BİLİMİ Proje.docx`: Final raporu. 
 
 ## Kullanılan Kütüphaneler
 - pandas
