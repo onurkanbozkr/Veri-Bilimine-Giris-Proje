@@ -1,31 +1,103 @@
-# Veri Bilimine Giriş Ödevi
+# Müşteri Segmentasyonu için K-Means Kümeleme Analizi
 
-## Proje Adı
-Müşteri Segmentasyonu için K-Means Kümeleme Analizi
+Bu proje, **Veri Bilimine Giriş** dersi kapsamında gerçekleştirilmiştir. Projede, müşterilerin **yıllık gelir** ve **harcama skoru** değişkenleri kullanılarak K-Means kümeleme algoritması ile müşteri segmentasyonu gerçekleştirilmiştir.
 
-## Grup Üyeleri
-- Onurkan Bozkır - 230101012
-- Egehan Akar - 230101024
-- Mert Çelenligil - 230101018
+Çalışmanın temel amacı, benzer gelir ve harcama davranışlarına sahip müşterileri belirleyerek veri odaklı müşteri analizi ve segmentasyon yaklaşımını uygulamaktır.
 
-## Dosyalar
-- `musteri_segmentasyonu_kmeans.ipynb`: Jupyter/Colab kod dosyası
-- `musteri_segmentasyonu_kmeans.py`: Python kod dosyası
-- `Mall_Customers.csv`: Veri seti dosyası. 
-- `VERİ BİLİMİ Proje.docx`: Final raporu. 
+## Proje Kapsamı
 
-## Kullanılan Kütüphaneler
-- pandas
-- matplotlib
-- scikit-learn
+Proje kapsamında aşağıdaki çalışmalar gerçekleştirilmiştir:
+
+* Veri setinin incelenmesi ve hazırlanması
+* Veri ön işleme ve veri kalitesinin kontrol edilmesi
+* Eksik değer ve aykırı gözlem kontrolleri
+* Değişkenlerin incelenmesi ve modelleme için uygun değişkenlerin seçilmesi
+* Keşifsel veri analizi (EDA)
+* Verilerin görselleştirilmesi
+* Elbow yöntemi ile uygun küme sayısının belirlenmesi
+* K-Means kümeleme algoritmasının uygulanması
+* Oluşturulan müşteri segmentlerinin analiz edilmesi ve yorumlanması
+
+## Veri Seti
+
+Çalışmada, **Mall Customer Segmentation Data** veri seti kullanılmıştır.
+
+Veri setinde müşterilere ilişkin aşağıdaki değişkenler bulunmaktadır:
+
+* Customer ID
+* Gender
+* Age
+* Annual Income
+* Spending Score
+
+Kümeleme modelinde müşterilerin **Annual Income** ve **Spending Score** değişkenleri kullanılmıştır.
+
+## Kullanılan Yöntem
+
+### K-Means Kümeleme
+
+K-Means algoritması kullanılarak müşteriler, yıllık gelir ve harcama skorları arasındaki benzerliklere göre gruplandırılmıştır.
+
+Küme sayısının belirlenmesinde **Elbow (Dirsek) Yöntemi** kullanılmış ve analiz sonucunda **5 kümenin** uygun olduğu belirlenmiştir.
+
+Oluşturulan kümeler genel olarak şu müşteri profillerini temsil etmektedir:
+
+1. Düşük gelir – düşük harcama
+2. Düşük gelir – yüksek harcama
+3. Orta gelir – orta harcama
+4. Yüksek gelir – düşük harcama
+5. Yüksek gelir – yüksek harcama
+
+## Kullanılan Teknolojiler
+
+* **Python**
+* **Pandas**
+* **NumPy**
+* **Matplotlib**
+* **Scikit-learn**
+* **Jupyter Notebook**
+
+## Proje Dosyaları
+
+| Dosya                                | Açıklama                                          |
+| ------------------------------------ | ------------------------------------------------- |
+| `musteri_segmentasyonu_kmeans.ipynb` | Jupyter Notebook üzerinde gerçekleştirilen analiz |
+| `musteri_segmentasyonu_kmeans.py`    | Python kaynak kodu                                |
+| `Mall_Customers.csv`                 | Kullanılan veri seti                              |
+| `Nihai Rapor.docx`                   | Proje raporu                                      |
+| `requirements.txt`                   | Kullanılan Python kütüphaneleri                   |
+
+## Proje Çıktıları
+
+Analiz sonucunda müşteriler gelir ve harcama davranışlarına göre **5 farklı segmente** ayrılmıştır.
+
+Kümeleme sonuçları, farklı müşteri gruplarının davranışlarının karşılaştırılması ve veri odaklı müşteri analizi açısından değerlendirilmiştir.
 
 ## Çalıştırma
-1. `Mall_Customers.csv` dosyasını kod dosyasıyla aynı klasöre koyun.
-2. Notebook kullanıyorsanız `musteri_segmentasyonu_kmeans.ipynb` dosyasını açın.
-3. Python dosyası kullanıyorsanız terminalden aşağıdaki komutu çalıştırın:
+
+Projeyi çalıştırmak için gerekli Python kütüphaneleri `requirements.txt` dosyasında yer almaktadır.
+
+Python dosyasını çalıştırmak için:
 
 ```bash
+pip install -r requirements.txt
 python musteri_segmentasyonu_kmeans.py
 ```
 
-Kod çalıştırıldığında grafikler PNG olarak kaydedilir ve `Mall_Customers_with_Clusters.csv` dosyası oluşturulur.
+Alternatif olarak:
+
+```text
+musteri_segmentasyonu_kmeans.ipynb
+```
+
+dosyası Jupyter Notebook veya Google Colab ortamında çalıştırılabilir.
+
+## Grup Üyeleri
+
+* **Onurkan Bozkır**
+* **Egehan Akar**
+* **Mert Çelenligil**
+
+## Proje Amacı
+
+Bu çalışma ile veri setinin hazırlanmasından analiz edilmesine, görselleştirilmesinden kümeleme modelinin oluşturulmasına kadar temel bir **veri analizi ve makine öğrenmesi iş akışı** uygulanmıştır.
