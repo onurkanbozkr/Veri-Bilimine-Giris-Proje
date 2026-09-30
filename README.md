@@ -1,6 +1,6 @@
 # Müşteri Segmentasyonu için K-Means Kümeleme Analizi
 
-Bu proje, **Veri Bilimine Giriş** dersi kapsamında gerçekleştirilmiştir. Projede, müşterilerin **yıllık gelir** ve **harcama skoru** değişkenleri kullanılarak K-Means kümeleme algoritması ile müşteri segmentasyonu gerçekleştirilmiştir.
+Bu proje, **Veri Bilimi** dersi kapsamında gerçekleştirilmiştir. Projede, müşterilerin **yıllık gelir** ve **harcama skoru** değişkenleri kullanılarak K-Means kümeleme algoritması ile müşteri segmentasyonu gerçekleştirilmiştir.
 
 Çalışmanın temel amacı, benzer gelir ve harcama davranışlarına sahip müşterileri belirleyerek veri odaklı müşteri analizi ve segmentasyon yaklaşımını uygulamaktır.
 
